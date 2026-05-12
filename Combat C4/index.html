@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combat C4 - Equipamiento Táctico Profesional</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABECERA (Navbar) -->
+    <header>
+        <div class="container navbar">
+            <!-- Logo con link al inicio -->
+            <div class="logo-container" onclick="window.location.href='index.html'" style="cursor:pointer">
+                <img src="IMG/LOGO_COMBAT_C4.png" alt="Combat C4 Logo" class="logo-img">
+                <span class="brand-name">COMBAT <span class="gold-text">C4</span></span>
+            </div>
+            
+            <nav>
+                <ul>
+                    <!-- Links dinámicos al catálogo con parámetros (opcional para el filtrado) -->
+                    <li><a href="catalogo.html?cat=ropa">Ropa</a></li>
+                    <li><a href="catalogo.html?cat=calzado">Calzado</a></li>
+                    <li><a href="catalogo.html?cat=accesorios">Accesorios</a></li>
+                    <li><a href="novedades.html">Novedades</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <!-- Link al Login -->
+                <a href="login.html" style="color: inherit;"><i class="fas fa-user"></i></a>
+                
+                <!-- Link al Carrito -->
+                <div class="cart-icon" onclick="window.location.href='carrito.html'" style="cursor:pointer">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HÉROE -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>EQUIPAMIENTO <span class="gold-text">DE ÉLITE</span></h1>
+            <p>Prepárate para la misión con lo mejor en ropa, calzado y accesorios tácticos.</p>
+            <!-- Botón funcional al catálogo -->
+            <button class="btn-gold" onclick="window.location.href='catalogo.html'">VER CATÁLOGO</button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS DESTACADOS -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>DESTACADOS TÁCTICOS</h2>
+                <div class="carousel-controls">
+                    <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="product-carousel" id="productCarousel">
+                    <!-- Generado por JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Combat C4. Todos los derechos reservados.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/100690972723863/" class="gold-text"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/combatc4" class="gold-text"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html> 

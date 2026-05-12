@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Combat C4</title>
+    
+    <!-- Archivo de estilos principal -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- FontAwesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABECERA (Reutilizada del Index) -->
+    <header>
+        <div class="container navbar">
+            <div class="logo-container" onclick="window.location.href='index.html'" style="cursor:pointer">
+                <img src="IMG/LOGO_COMBAT_C4.png" alt="Combat C4 Logo" class="logo-img">
+                <span class="brand-name">COMBAT <span class="gold-text">C4</span></span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="auth-container">
+        <div class="auth-box">
+            <img src="IMG/LOGO_COMBAT_C4.png" alt="Combat C4" class="auth-logo">
+            <h2>INICIAR <span class="gold-text">SESIÓN</span></h2>
+            
+            <form id="loginForm">
+                <input type="email" placeholder="Correo de Operador" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit" class="btn-gold">INGRESAR AL SISTEMA</button>
+            </form>
+            
+            <p>¿Eres nuevo recluta? <a href="registro.html" class="gold-text">Regístrate</a></p>
+        </div>
+    </main>
+
+    <!-- FOOTER (Reutilizado del Index) -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Combat C4. Todos los derechos reservados.</p>
+            <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para manejar la lógica de login -->
+    <script src="JS/login.js"></script>
+</body>
+</html>

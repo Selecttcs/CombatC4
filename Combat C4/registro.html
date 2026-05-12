@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Recluta - Combat C4</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header>
+        <div class="container navbar">
+            <div class="logo-container" onclick="window.location.href='index.html'" style="cursor:pointer">
+                <img src="IMG/LOGO_COMBAT_C4.png" alt="Combat C4 Logo" class="logo-img">
+                <span class="brand-name">COMBAT <span class="gold-text">C4</span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- FORMULARIO DE REGISTRO -->
+    <main class="auth-container">
+        <div class="auth-box">
+            <img src="IMG/LOGO_COMBAT_C4.png" alt="Combat C4" class="auth-logo">
+            <h2>NUEVO <span class="gold-text">REGISTRO</span></h2>
+            
+            <form id="registerForm">
+                <input type="text" placeholder="Nombre Completo" required>
+                <input type="email" placeholder="Correo de Operador" required>
+                <input type="password" placeholder="Crear Contraseña" required>
+                <input type="password" placeholder="Confirmar Contraseña" required>
+                
+                <div style="text-align: left; font-size: 12px; margin: 10px 0; color: var(--text-muted);">
+                    <label>
+                        <input type="checkbox" required> Acepto los términos de servicio táctico.
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-gold">CREAR CUENTA</button>
+            </form>
+            
+            <p>¿Ya tienes cuenta? <a href="login.html" class="gold-text">Inicia Sesión</a></p>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Combat C4. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

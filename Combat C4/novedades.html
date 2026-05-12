@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novedades - Combat C4</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header>
+        <div class="container navbar">
+            <div class="logo-container" onclick="window.location.href='index.html'" style="cursor:pointer">
+                <img src="IMG/LOGO_COMBAT_C4.png" alt="Combat C4 Logo" class="logo-img">
+                <span class="brand-name">COMBAT <span class="gold-text">C4</span></span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="catalogo.html?cat=ropa">Ropa</a></li>
+                    <li><a href="catalogo.html?cat=calzado">Calzado</a></li>
+                    <li><a href="catalogo.html?cat=accesorios">Accesorios</a></li>
+                    <li><a href="novedades.html" class="gold-text">Novedades</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <a href="login.html" style="color: inherit;"><i class="fas fa-user"></i></a>
+                <div class="cart-icon" onclick="window.location.href='carrito.html'" style="cursor:pointer">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER DE NOVEDADES -->
+    <section class="hero-small">
+        <div class="container">
+            <h1>PRÓXIMAS <span class="gold-text">MISIONES</span></h1>
+            <p>Nuevos ingresos y preventas exclusivas para operadores.</p>
+        </div>
+    </section>
+
+    <!-- GRILLA DE NOVEDADES -->
+    <main class="container content-section">
+        <div class="product-grid" id="novedadesGrid">
+            <!-- Ejemplo de Producto en Preventa -->
+            <div class="product-card new-arrival">
+                <div class="badge-new">NEW</div>
+                <img src="IMG/BOTAS_MAGNUM.png" alt="Botas Magnum" class="product-img" style="height: 150px;">
+                <div class="product-info">
+                    <h3>Botas Magnum</h3>
+                    <p class="price gold-text">$85.990</p>
+                    <button class="btn-gold">RESERVAR</button>
+                </div>
+            </div>
+
+            <!-- Puedes replicar o generar más con JS -->
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Combat C4. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
